@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: geek-red.github.io/quartz
+  baseUrl: geek-red.github.io/geek-red
   ignorePatterns:
     - private
     - templates
