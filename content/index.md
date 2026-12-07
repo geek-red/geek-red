@@ -1,6 +1,29 @@
 ---
-title: Welcome to Quartz
+title: 目录
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+[[信息来源汇总]]
+# 我是
+大三·信息安全专业学生，就读[SHIEP](https://www.shiep.edu.cn/)
+目前正在研究
+1. js逆向
+2. 安卓逆向
+3. 爬虫
+4. AI
+
+# 我计划
+- [ ] 用quartz+obsidian搭建Digital Garden，写插件自动发布文章到草稿箱，目的是 a. 获客 b. 流量
+	- [ ] CSDN
+	- [ ] 掘金
+	- [ ] 小红书
+	- [ ] 闲鱼
+	- [ ] Bilibili专栏
+	- [ ] 抖音图文
+	- [ ] 知乎
+	- [ ] 以及其他
+- [ ] 优化quartz站的
+	- [ ] GEO和SEO
+	- [ ] 增加评论功能
+- [ ] 每周文章更新
+	- [ ] 至少一个工具的使用和功能解析
+	- [ ] 至少一个技术文章的学习和踩坑过程
